@@ -976,6 +976,6 @@ ecommerce-data-warehouse
 
 - GitHub: [CryptedBlade](https://github.com/CryptedBlade)
 - LinkedIn: [linkedin.com/in/harshhhhhh](https://www.linkedin.com/in/harshhhhhh)
-- Portfolio: [harshhhhhdata.lovable.app](https://harshhhhhdata.lovable.app)
+- Portfolio: [harshhhhhdata.pages.dev](https://harshhhhhdata.pages.dev)
 
 *Feedback and questions are welcome through GitHub issues.*
